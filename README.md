@@ -20,7 +20,9 @@ This THOR plugin automatically detects and extracts quarantined files from Micro
 
 ## Installation
 
-Simply package the plugin source and metadata into a ZIP and place it in THOR’s `plugins/` directory.
+Download `plugin.zip` from the [latest release](https://github.com/thor-plugins/defender-quarantine/releases/latest) and place it in THOR’s `plugins/` directory. The plugin requires THOR 11.
+
+To build the ZIP yourself instead, package the plugin source and metadata:
 
 ```bash
 zip -j defenderquarantine.zip defender_quarantine.go metadata.yml

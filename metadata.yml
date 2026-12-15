@@ -2,4 +2,4 @@ name: DefenderQuarantineExtractor
 version: v0.1.0
 description: Extracts original payloads from Windows Defender quarantine files so THOR can scan them.
 author: Florian Roth & o4-mini-high
-requires_thor: v10.8.0
+requires_thor: v11.0.0-0
