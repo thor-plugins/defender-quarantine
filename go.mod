@@ -3,8 +3,8 @@ module github.com/thor-plugins/defenderquarantine
 go 1.22
 
 require (
-	github.com/NextronSystems/jsonlog v0.0.0-20250205144531-15ac5e18da0c
-	github.com/NextronSystems/thor-plugin v0.0.0-20250320142636-1a0a2af9451a
+	github.com/NextronSystems/jsonlog v1.0.0-alpha.0.20260217085034-6cb530d8ac82
+	github.com/NextronSystems/thor-plugin v0.0.0-20260220110445-732bd59e9da7
 )
 
 require (
